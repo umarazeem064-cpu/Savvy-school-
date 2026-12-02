@@ -1,0 +1,6 @@
+{
+  "name": "The Savvy School Burewala Campus",
+  "description": "Official academic portal and online admissions website for The Savvy School Burewala Campus (Canal Road, Burewala, Punjab, Pakistan).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

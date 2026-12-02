@@ -1,0 +1,1804 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Savvy School Burewala Campus | Canal Road, Burewala</title>
+    <meta
+      name="description"
+      content="The Savvy School Burewala Campus on Canal Road (Near Canal Garden & Green View), Burewala, Vehari. Montessori, Primary, Middle, and Matric (BISE) admissions open for 2026–2027."
+    />
+    <meta property="og:title" content="The Savvy School Burewala Campus | Canal Road, Burewala" />
+    <meta
+      property="og:description"
+      content="Quality education and character building from Playgroup to Matric in Burewala, Punjab. Apply online or inquire via WhatsApp Admission Desk."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Fonts: Cormorant Garamond (Academic Display), Plus Jakarta Sans (Body/UI), JetBrains Mono (Tabular Numerals), Noto Nastaliq Urdu -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=JetBrains+Mono:wght@500;600&family=Noto+Nastaliq+Urdu:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Tailwind CSS via CDN for instant Netlify single-file deployment -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              navy: {
+                50: '#eff4ff',
+                100: '#dbe6fe',
+                700: '#1d4ed8',
+                800: '#1e3a8a',
+                900: '#0f172a',
+                950: '#080e1c',
+              },
+              scholar: {
+                500: '#f59e0b',
+                600: '#d97706',
+                700: '#b45309',
+              },
+              emerald: {
+                600: '#059669',
+                700: '#047857',
+              },
+            },
+            fontFamily: {
+              display: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+              sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+              mono: ['"JetBrains Mono"', 'monospace'],
+              urdu: ['"Noto Nastaliq Urdu"', 'serif'],
+            },
+          },
+        },
+      };
+    </script>
+
+    <!-- Prevent dark-mode flash before first paint -->
+    <script>
+      (function () {
+        try {
+          var savedTheme = localStorage.getItem('savvy_burewala_theme');
+          if (savedTheme === 'dark') {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+
+    <style>
+      :root {
+        color-scheme: light;
+      }
+      html.dark {
+        color-scheme: dark;
+      }
+      body {
+        font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+        -webkit-font-smoothing: antialiased;
+      }
+      .font-display-serif {
+        font-family: 'Cormorant Garamond', Georgia, serif;
+      }
+      .tabular-nums {
+        font-variant-numeric: tabular-nums;
+      }
+      .headline-balance {
+        text-wrap: balance;
+      }
+      /* Urdu Nastaliq line-height comfort when switched to Urdu */
+      html[data-lang='ur'] .ur-prose {
+        font-family: 'Noto Nastaliq Urdu', serif;
+        line-height: 2.15;
+      }
+      /* Respect reduced motion preferences */
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto !important;
+        }
+        *,
+        *::before,
+        *::after {
+          animation-duration: 0.01ms !important;
+          transition-duration: 0.01ms !important;
+        }
+      }
+      /* Subtle marquee scroll for notice text on narrow screens */
+      @keyframes noticeScroll {
+        0% {
+          transform: translateX(0%);
+        }
+        100% {
+          transform: translateX(-50%);
+        }
+      }
+      .notice-track {
+        display: inline-flex;
+        white-space: nowrap;
+      }
+      @media (max-width: 767px) {
+        .notice-track {
+          animation: noticeScroll 22s linear infinite;
+        }
+        .notice-track:hover {
+          animation-play-state: paused;
+        }
+      }
+    </style>
+  </head>
+
+  <body class="bg-white text-slate-900 dark:bg-navy-950 dark:text-slate-100 transition-colors duration-200 selection:bg-navy-800 selection:text-white dark:selection:bg-scholar-500 dark:selection:text-slate-950">
+    <!-- ================================================================
+         1. TOP ADMISSION NOTICE BAR (Non-sticky to preserve mobile viewport)
+         ================================================================ -->
+    <div
+      id="admission-notice-bar"
+      class="bg-navy-900 text-slate-100 border-b border-slate-800 text-xs sm:text-[13px] py-2 px-4 overflow-hidden"
+    >
+      <div class="max-w-7xl mx-auto flex items-center justify-between gap-4">
+        <div class="overflow-hidden flex-1">
+          <div class="notice-track gap-8">
+            <span data-i18n="noticeBar" class="ur-prose font-medium tracking-wide">
+              Admissions Open for Academic Session 2026–2027 | Limited Seats &amp; Merit Scholarships Available — Apply Online or via WhatsApp (+92 300 2725111)
+            </span>
+            <span aria-hidden="true" class="md:hidden text-slate-400">·</span>
+            <span aria-hidden="true" data-i18n="noticeBar" class="md:hidden ur-prose font-medium tracking-wide">
+              Admissions Open for Academic Session 2026–2027 | Limited Seats &amp; Merit Scholarships Available — Apply Online or via WhatsApp (+92 300 2725111)
+            </span>
+          </div>
+        </div>
+        <a
+          href="https://wa.me/923002725111?text=Assalam-o-Alaikum%2C%20I%20would%20like%20information%20regarding%20Admissions%202026-2027%20at%20The%20Savvy%20School%20Burewala%20Campus."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="hidden sm:inline-flex items-center gap-1.5 text-scholar-500 hover:text-amber-300 font-semibold whitespace-nowrap shrink-0 transition-colors"
+        >
+          <span data-i18n="noticeWhatsapp">WhatsApp Admission Desk</span>
+          <span aria-hidden="true">&rarr;</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- ================================================================
+         2. STICKY NAVIGATION HEADER (Clean 3-Zone Top Bar Contract)
+         ================================================================ -->
+    <header class="sticky top-0 z-40 bg-white/95 dark:bg-navy-950/95 backdrop-blur-md border-b border-slate-200 dark:border-slate-800">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-6 lg:gap-8">
+        <!-- Zone 1: Brand Wordmark (Official Savvy School crest logo + name) -->
+        <a
+          href="#home"
+          class="inline-flex items-center gap-2.5 text-slate-900 dark:text-white whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-navy-800 rounded-md"
+        >
+          <img
+            src="/assets/aistudio/savvy_logo.jpg"
+            alt="The Savvy School Official Crest Logo"
+            referrerpolicy="no-referrer"
+            class="w-10 h-10 rounded-full object-cover border border-slate-200 dark:border-slate-700 bg-white shrink-0"
+          />
+          <span class="font-display-serif text-xl sm:text-2xl font-bold tracking-tight">The Savvy School</span>
+        </a>
+
+        <!-- Zone 2: Concise Single-Line Navigation Links -->
+        <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-6 text-sm font-medium text-slate-600 dark:text-slate-300">
+          <a href="#home" data-i18n="navHome" class="hover:text-navy-800 dark:hover:text-white transition-colors whitespace-nowrap shrink-0 py-1">Home</a>
+          <a href="#programs" data-i18n="navPrograms" class="hover:text-navy-800 dark:hover:text-white transition-colors whitespace-nowrap shrink-0 py-1">Programs</a>
+          <a href="#facilities" data-i18n="navFacilities" class="hover:text-navy-800 dark:hover:text-white transition-colors whitespace-nowrap shrink-0 py-1">Facilities</a>
+          <a href="#results" data-i18n="navResults" class="hover:text-navy-800 dark:hover:text-white transition-colors whitespace-nowrap shrink-0 py-1">Board Results</a>
+          <a href="#reviews" data-i18n="navReviews" class="hover:text-navy-800 dark:hover:text-white transition-colors whitespace-nowrap shrink-0 py-1">Reviews</a>
+          <a href="#campus-map" data-i18n="navMap" class="hover:text-navy-800 dark:hover:text-white transition-colors whitespace-nowrap shrink-0 py-1">Campus Map</a>
+        </nav>
+
+        <!-- Zone 3: Language Switcher, Dark Mode Toggle & Primary CTA -->
+        <div class="flex items-center gap-2.5 shrink-0">
+          <!-- Language Segmented Control -->
+          <div class="inline-flex items-center p-0.5 rounded-lg bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700" role="group" aria-label="Language switcher">
+            <button
+              type="button"
+              id="lang-btn-en"
+              onclick="setLanguage('en')"
+              class="px-2.5 py-1.5 text-xs font-semibold rounded-md transition-colors whitespace-nowrap shrink-0 bg-white dark:bg-navy-900 text-slate-900 dark:text-white shadow-sm"
+            >
+              EN
+            </button>
+            <button
+              type="button"
+              id="lang-btn-ur"
+              onclick="setLanguage('ur')"
+              class="px-2.5 py-1.5 text-xs font-semibold rounded-md transition-colors whitespace-nowrap shrink-0 text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white"
+            >
+              اردو
+            </button>
+          </div>
+
+          <!-- Dark / Light Theme Toggle -->
+          <button
+            type="button"
+            id="theme-toggle"
+            onclick="toggleTheme()"
+            aria-label="Toggle dark mode"
+            class="w-10 h-10 inline-flex items-center justify-center rounded-lg border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/80 text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-700 transition-colors shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-navy-800"
+          >
+            <!-- Sun Icon (shown in dark mode) -->
+            <svg class="w-4 h-4 hidden dark:block" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="12" cy="12" r="4" />
+              <path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32l1.41-1.41" stroke-linecap="round" />
+            </svg>
+            <!-- Moon Icon (shown in light mode) -->
+            <svg class="w-4 h-4 block dark:hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+
+          <!-- Primary CTA Button -->
+          <a
+            href="#admission-form"
+            data-i18n="ctaApplyHeader"
+            class="hidden sm:inline-flex items-center justify-center px-4 py-2.5 text-xs sm:text-sm font-semibold text-white bg-navy-800 hover:bg-navy-900 dark:bg-scholar-600 dark:hover:bg-scholar-500 rounded-lg transition-colors whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-navy-800"
+          >
+            Apply Now
+          </a>
+
+          <!-- Mobile Drawer Trigger -->
+          <button
+            type="button"
+            id="mobile-menu-open"
+            onclick="toggleMobileMenu(true)"
+            aria-label="Open menu"
+            aria-expanded="false"
+            class="lg:hidden w-10 h-10 inline-flex items-center justify-center rounded-lg border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors shrink-0"
+          >
+            <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Mobile Navigation Slide-Over Drawer -->
+    <div id="mobile-drawer" class="fixed inset-0 z-50 hidden" aria-hidden="true">
+      <div class="fixed inset-0 bg-slate-950/60 backdrop-blur-xs" onclick="toggleMobileMenu(false)"></div>
+      <div class="fixed inset-y-0 right-0 w-full max-w-xs bg-white dark:bg-navy-900 border-l border-slate-200 dark:border-slate-800 p-6 flex flex-col justify-between shadow-2xl">
+        <div>
+          <div class="flex items-center justify-between pb-6 border-b border-slate-200 dark:border-slate-800">
+            <span class="font-display-serif text-xl font-bold text-slate-900 dark:text-white">The Savvy School</span>
+            <button
+              type="button"
+              onclick="toggleMobileMenu(false)"
+              aria-label="Close menu"
+              class="w-10 h-10 inline-flex items-center justify-center rounded-lg border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200"
+            >
+              <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+              </svg>
+            </button>
+          </div>
+          <nav class="mt-6 flex flex-col gap-2 text-base font-medium text-slate-700 dark:text-slate-200">
+            <a href="#home" onclick="toggleMobileMenu(false)" data-i18n="navHome" class="py-3 px-3 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800">Home</a>
+            <a href="#programs" onclick="toggleMobileMenu(false)" data-i18n="navPrograms" class="py-3 px-3 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800">Programs</a>
+            <a href="#facilities" onclick="toggleMobileMenu(false)" data-i18n="navFacilities" class="py-3 px-3 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800">Facilities</a>
+            <a href="#results" onclick="toggleMobileMenu(false)" data-i18n="navResults" class="py-3 px-3 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800">Board Results</a>
+            <a href="#reviews" onclick="toggleMobileMenu(false)" data-i18n="navReviews" class="py-3 px-3 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800">Reviews</a>
+            <a href="#campus-map" onclick="toggleMobileMenu(false)" data-i18n="navMap" class="py-3 px-3 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800">Campus Map</a>
+          </nav>
+        </div>
+
+        <div class="pt-6 border-t border-slate-200 dark:border-slate-800 space-y-3">
+          <a
+            href="#admission-form"
+            onclick="toggleMobileMenu(false)"
+            data-i18n="ctaApplyHero"
+            class="w-full inline-flex items-center justify-center px-4 py-3 text-sm font-semibold text-white bg-navy-800 hover:bg-navy-900 dark:bg-scholar-600 rounded-lg"
+          >
+            Apply for Admission 2026–27
+          </a>
+          <a
+            href="tel:+923002725111"
+            dir="ltr"
+            class="w-full inline-flex items-center justify-center gap-2 px-4 py-3 text-sm font-semibold border border-slate-300 dark:border-slate-700 rounded-lg text-slate-800 dark:text-slate-100"
+          >
+            Call +92 300 2725111
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <main>
+      <!-- ================================================================
+           3. HERO SECTION (Editorial Split + Full-Width Fact Strip Below)
+           ================================================================ -->
+      <section id="home" class="relative bg-slate-50 dark:bg-navy-900/40 border-b border-slate-200 dark:border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 pb-12 lg:pt-16 lg:pb-16">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-stretch">
+            <!-- Left Hero Copy -->
+            <div class="lg:col-span-6 flex flex-col justify-center">
+              <!-- Clean Unboxed Metadata Line (Zero-Pill Rule) -->
+              <div class="flex flex-wrap items-center gap-x-2.5 gap-y-1 text-xs sm:text-sm font-medium text-slate-600 dark:text-slate-300 mb-5">
+                <span class="text-navy-800 dark:text-scholar-500 font-semibold" data-i18n="heroLocation">Burewala Campus · Canal Road</span>
+                <span aria-hidden="true" class="text-slate-400">·</span>
+                <span class="inline-flex items-center gap-1">
+                  <svg class="w-4 h-4 text-scholar-600 dark:text-scholar-500" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                  </svg>
+                  <span class="tabular-nums font-semibold text-slate-900 dark:text-white">4.7</span>
+                  <span data-i18n="heroRatingLabel">Google Rating</span>
+                </span>
+                <span aria-hidden="true" class="text-slate-400">·</span>
+                <span>BISE Multan &amp; Montessori</span>
+              </div>
+
+              <h1
+                data-i18n="heroTitle"
+                class="ur-prose headline-balance font-display-serif text-4xl sm:text-5xl lg:text-[3.4rem] font-bold leading-[1.12] tracking-tight text-slate-900 dark:text-white"
+              >
+                Shaping Future Leaders Through Quality Education &amp; Character Building
+              </h1>
+
+              <p
+                data-i18n="heroSubtitle"
+                class="ur-prose mt-5 text-base sm:text-lg text-slate-600 dark:text-slate-300 leading-relaxed max-w-xl"
+              >
+                Located along the serene Canal Road near Canal Garden and Green View, The Savvy School Burewala Campus delivers structured Montessori, Primary, Middle, and Matriculation schooling rooted in academic discipline, conceptual science, and Islamic moral values.
+              </p>
+
+              <!-- Primary & Secondary CTAs -->
+              <div class="mt-8 flex flex-wrap items-center gap-3.5">
+                <a
+                  href="#admission-form"
+                  data-i18n="ctaApplyHero"
+                  class="inline-flex items-center justify-center px-6 py-3.5 text-sm font-semibold text-white bg-navy-800 hover:bg-navy-900 dark:bg-scholar-600 dark:hover:bg-scholar-500 rounded-lg transition-colors whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-navy-800"
+                >
+                  Apply for Admission 2026–27
+                </a>
+                <a
+                  href="#programs"
+                  data-i18n="ctaExploreHero"
+                  class="inline-flex items-center justify-center px-6 py-3.5 text-sm font-semibold text-slate-800 dark:text-slate-100 bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 hover:border-navy-800 dark:hover:border-slate-500 rounded-lg transition-colors whitespace-nowrap shrink-0"
+                >
+                  Explore Academic Programs
+                </a>
+              </div>
+
+              <!-- Quick Direct Contact Row -->
+              <div class="mt-8 pt-6 border-t border-slate-200 dark:border-slate-800 flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-slate-600 dark:text-slate-300">
+                <a href="tel:+923002725111" dir="ltr" class="inline-flex items-center gap-2 hover:text-navy-800 dark:hover:text-scholar-500 font-medium tabular-nums transition-colors">
+                  <svg class="w-4 h-4 text-navy-800 dark:text-scholar-500 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                  </svg>
+                  +92 300 2725111
+                </a>
+                <a
+                  href="https://wa.me/923002725111?text=Assalam-o-Alaikum%2C%20I%20want%20to%20inquire%20about%20admissions%20at%20The%20Savvy%20School%20Burewala%20Campus."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center gap-2 text-emerald-700 dark:text-emerald-400 hover:underline font-medium"
+                >
+                  <svg class="w-4 h-4 shrink-0" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.375c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.531.078-1.203.109-1.938-.125-.453-.141-1.031-.344-1.766-.656-3.078-1.328-5.094-4.438-5.25-4.641-.156-.203-1.25-1.656-1.25-3.156s.781-2.234 1.063-2.547c.281-.313.609-.391.813-.391.203 0 .406 0 .578.016.188.016.438-.078.688.516.25.609.859 2.094.938 2.25.078.156.125.344.016.547-.109.203-.156.344-.313.531-.156.188-.328.406-.469.547-.156.156-.328.328-.141.656.188.328.844 1.391 1.813 2.25 1.25 1.109 2.297 1.453 2.625 1.609.328.156.516.125.703-.094.188-.219.813-.953 1.031-1.281.219-.328.438-.266.734-.156.297.109 1.891.891 2.219 1.047.328.156.547.234.625.375.078.141.078.813-.172 1.516z" />
+                  </svg>
+                  <span data-i18n="heroWhatsappLink">WhatsApp Admission Office</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Right Hero Architectural Campus Image (Unique .jpg #1, High Priority) -->
+            <div class="lg:col-span-6 flex">
+              <figure class="relative w-full overflow-hidden rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-200 dark:bg-slate-800 aspect-[16/9] lg:aspect-auto lg:min-h-[430px]">
+                <img
+                  src="/src/assets/images/hero_savvy_campus_1796225706386.jpg"
+                  alt="The Savvy School Burewala Campus purpose-built academic building and green courtyard along Canal Road, Burewala"
+                  fetchpriority="high"
+                  loading="eager"
+                  referrerpolicy="no-referrer"
+                  onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+                  class="w-full h-full object-cover"
+                />
+                <!-- Zero-Broken-Image CSS/SVG Fallback -->
+                <div class="hidden absolute inset-0 bg-gradient-to-br from-navy-900 via-navy-800 to-slate-900 flex flex-col items-center justify-center p-8 text-center text-white">
+                  <svg class="w-12 h-12 text-scholar-500 mb-3" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 14l9-5-9-5-9 5 9 5zm0 0l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z" />
+                  </svg>
+                  <p class="font-display-serif text-2xl font-bold">The Savvy School — Burewala Campus</p>
+                  <p class="text-sm text-slate-300 mt-1">Near Canal Garden, Canal Road, Burewala</p>
+                </div>
+                <figcaption class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-slate-950/85 via-slate-950/40 to-transparent p-5 sm:p-6 text-white">
+                  <p class="text-xs font-medium text-amber-300">Canal Campus · Vehari District</p>
+                  <p class="text-sm sm:text-base font-semibold mt-0.5">Near Canal Garden &amp; Green View, Canal Road, Burewala</p>
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+
+          <!-- Full-Width Campus Credentials Strip Below Hero Split -->
+          <div class="mt-10 grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 pt-8 border-t border-slate-200 dark:border-slate-800">
+            <div>
+              <p class="text-xs text-slate-500 dark:text-slate-400" data-i18n="stripAddressLabel">Campus Location</p>
+              <p class="mt-1 text-sm font-semibold text-slate-900 dark:text-white">Canal Road, Burewala</p>
+            </div>
+            <div>
+              <p class="text-xs text-slate-500 dark:text-slate-400" data-i18n="stripHoursLabel">School Timings</p>
+              <p class="mt-1 text-sm font-semibold text-slate-900 dark:text-white tabular-nums">Mon–Sat · 8:00 AM – 2:00 PM</p>
+            </div>
+            <div>
+              <p class="text-xs text-slate-500 dark:text-slate-400" data-i18n="stripAffiliationLabel">Academic Affiliation</p>
+              <p class="mt-1 text-sm font-semibold text-slate-900 dark:text-white">Montessori to BISE Matric</p>
+            </div>
+            <div>
+              <p class="text-xs text-slate-500 dark:text-slate-400" data-i18n="stripPrincipalLabel">Campus Leadership</p>
+              <p class="mt-1 text-sm font-semibold text-slate-900 dark:text-white">Principal M. Amjad Shahzad</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           4. ACADEMIC PROGRAMS & GRADE WINGS (4 Structured Cards, Unique .jpgs)
+           ================================================================ -->
+      <section id="programs" class="py-16 lg:py-24 bg-white dark:bg-navy-950">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="max-w-2xl">
+            <p class="text-xs font-semibold tracking-wider text-navy-800 dark:text-scholar-500 uppercase" data-i18n="programsKicker">
+              Structured Grade Progression
+            </p>
+            <h2
+              data-i18n="programsTitle"
+              class="ur-prose headline-balance mt-2 font-display-serif text-3xl sm:text-4xl font-bold text-slate-900 dark:text-white"
+            >
+              Academic Programs &amp; Grade Wings
+            </h2>
+            <p data-i18n="programsSubtitle" class="ur-prose mt-3 text-base text-slate-600 dark:text-slate-300 leading-relaxed">
+              Every stage builds clear conceptual foundations—combining Oxford-aligned literacy, STEM reasoning, Nazra Quran, and BISE board readiness.
+            </p>
+          </div>
+
+          <div class="mt-12 grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
+            <!-- Wing 1: Montessori & Early Years (Unique .jpg #2) -->
+            <article class="flex flex-col rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-navy-900/50 overflow-hidden">
+              <div class="relative aspect-[4/3] bg-slate-200 dark:bg-slate-800 overflow-hidden">
+                <img
+                  src="/src/assets/images/wing_montessori_classroom_1796225706449.jpg"
+                  alt="Montessori and Early Years classroom at The Savvy School Burewala Campus with wooden phonics learning tools"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                  onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+                  class="w-full h-full object-cover"
+                />
+                <div class="hidden absolute inset-0 bg-gradient-to-br from-amber-50 to-slate-100 dark:from-slate-800 dark:to-navy-900 flex items-center justify-center p-6 text-center">
+                  <span class="font-display-serif text-xl font-bold text-slate-700 dark:text-slate-200">Montessori &amp; Early Years Wing</span>
+                </div>
+              </div>
+              <div class="p-6 sm:p-8 flex-1 flex flex-col justify-between">
+                <div>
+                  <div class="text-xs font-medium text-slate-500 dark:text-slate-400">
+                    <span>01. Playgroup – Prep</span>
+                    <span aria-hidden="true" class="mx-1.5">·</span>
+                    <span>Ages 3–6 Years</span>
+                  </div>
+                  <h3 data-i18n="wing1Title" class="ur-prose mt-2 text-xl font-bold text-slate-900 dark:text-white">
+                    Montessori &amp; Early Years
+                  </h3>
+                  <p class="mt-2.5 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                    A warm, child-centered second home emphasizing tactile Montessori apparatus, Jolly Phonics, foundational Urdu &amp; English handwriting, sensory numeracy, and Islamic manners.
+                  </p>
+                  <ul class="mt-4 pt-4 border-t border-slate-200 dark:border-slate-800 grid grid-cols-2 gap-2 text-xs font-medium text-slate-700 dark:text-slate-300">
+                    <li>Phonics &amp; Spoken English</li>
+                    <li>Montessori Numeracy</li>
+                    <li>Fine Motor &amp; Art Studio</li>
+                    <li>Daily Dua &amp; Adab</li>
+                  </ul>
+                </div>
+                <div class="mt-6">
+                  <button
+                    type="button"
+                    onclick="selectProgramForAdmission('Playgroup / Montessori')"
+                    data-i18n="inquireBtn"
+                    class="w-full sm:w-auto inline-flex items-center justify-center px-5 py-2.5 text-sm font-semibold text-white bg-navy-800 hover:bg-navy-900 dark:bg-scholar-600 dark:hover:bg-scholar-500 rounded-lg transition-colors whitespace-nowrap"
+                  >
+                    Inquire for This Class
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Wing 2: Primary Wing (Unique .jpg #3) -->
+            <article class="flex flex-col rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-navy-900/50 overflow-hidden">
+              <div class="relative aspect-[4/3] bg-slate-200 dark:bg-slate-800 overflow-hidden">
+                <img
+                  src="/src/assets/images/wing_stem_classroom_1796225707365.jpg"
+                  alt="Primary Wing students learning mathematics and geometry at The Savvy School Burewala Campus"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                  onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+                  class="w-full h-full object-cover"
+                />
+                <div class="hidden absolute inset-0 bg-gradient-to-br from-blue-50 to-slate-100 dark:from-slate-800 dark:to-navy-900 flex items-center justify-center p-6 text-center">
+                  <span class="font-display-serif text-xl font-bold text-slate-700 dark:text-slate-200">Primary School Wing</span>
+                </div>
+              </div>
+              <div class="p-6 sm:p-8 flex-1 flex flex-col justify-between">
+                <div>
+                  <div class="text-xs font-medium text-slate-500 dark:text-slate-400">
+                    <span>02. Grade 1 – Grade 5</span>
+                    <span aria-hidden="true" class="mx-1.5">·</span>
+                    <span>Oxford &amp; National Core</span>
+                  </div>
+                  <h3 data-i18n="wing2Title" class="ur-prose mt-2 text-xl font-bold text-slate-900 dark:text-white">
+                    Primary School Wing
+                  </h3>
+                  <p class="mt-2.5 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                    Structured academic habits covering Oxford English grammar and comprehension, conceptual Mathematics, General Science, introductory Computing, Urdu, and Nazra Quran.
+                  </p>
+                  <ul class="mt-4 pt-4 border-t border-slate-200 dark:border-slate-800 grid grid-cols-2 gap-2 text-xs font-medium text-slate-700 dark:text-slate-300">
+                    <li>Oxford English &amp; Urdu</li>
+                    <li>Conceptual Mathematics</li>
+                    <li>General Science &amp; ICT</li>
+                    <li>Islamiat &amp; Nazra Quran</li>
+                  </ul>
+                </div>
+                <div class="mt-6">
+                  <button
+                    type="button"
+                    onclick="selectProgramForAdmission('Primary (Grade 1 - 5)')"
+                    data-i18n="inquireBtn"
+                    class="w-full sm:w-auto inline-flex items-center justify-center px-5 py-2.5 text-sm font-semibold text-white bg-navy-800 hover:bg-navy-900 dark:bg-scholar-600 dark:hover:bg-scholar-500 rounded-lg transition-colors whitespace-nowrap"
+                  >
+                    Inquire for This Class
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Wing 3: Middle School Wing (Unique .jpg #4) -->
+            <article class="flex flex-col rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-navy-900/50 overflow-hidden">
+              <div class="relative aspect-[4/3] bg-slate-200 dark:bg-slate-800 overflow-hidden">
+                <img
+                  src="/src/assets/images/facility_computer_lab_1796225709041.jpg"
+                  alt="Middle school students practicing digital literacy and STEM computing in the computer lab"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                  onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+                  class="w-full h-full object-cover"
+                />
+                <div class="hidden absolute inset-0 bg-gradient-to-br from-emerald-50 to-slate-100 dark:from-slate-800 dark:to-navy-900 flex items-center justify-center p-6 text-center">
+                  <span class="font-display-serif text-xl font-bold text-slate-700 dark:text-slate-200">Middle School Wing</span>
+                </div>
+              </div>
+              <div class="p-6 sm:p-8 flex-1 flex flex-col justify-between">
+                <div>
+                  <div class="text-xs font-medium text-slate-500 dark:text-slate-400">
+                    <span>03. Grade 6 – Grade 8</span>
+                    <span aria-hidden="true" class="mx-1.5">·</span>
+                    <span>Pre-Board STEM Track</span>
+                  </div>
+                  <h3 data-i18n="wing3Title" class="ur-prose mt-2 text-xl font-bold text-slate-900 dark:text-white">
+                    Middle School Wing
+                  </h3>
+                  <p class="mt-2.5 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                    Analytical STEM preparation bridging elementary learning and Matriculation—featuring lab-supported Science, Algebra &amp; Geometry, Computer Programming basics, and debate societies.
+                  </p>
+                  <ul class="mt-4 pt-4 border-t border-slate-200 dark:border-slate-800 grid grid-cols-2 gap-2 text-xs font-medium text-slate-700 dark:text-slate-300">
+                    <li>Algebra &amp; Geometry</li>
+                    <li>Pre-Matric Science</li>
+                    <li>IT &amp; Coding Foundations</li>
+                    <li>Speech &amp; Essay Writing</li>
+                  </ul>
+                </div>
+                <div class="mt-6">
+                  <button
+                    type="button"
+                    onclick="selectProgramForAdmission('Middle (Grade 6 - 8)')"
+                    data-i18n="inquireBtn"
+                    class="w-full sm:w-auto inline-flex items-center justify-center px-5 py-2.5 text-sm font-semibold text-white bg-navy-800 hover:bg-navy-900 dark:bg-scholar-600 dark:hover:bg-scholar-500 rounded-lg transition-colors whitespace-nowrap"
+                  >
+                    Inquire for This Class
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Wing 4: Secondary / Matriculation & Pre-O-Level Track (Unique .jpg #5) -->
+            <article class="flex flex-col rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-navy-900/50 overflow-hidden">
+              <div class="relative aspect-[4/3] bg-slate-200 dark:bg-slate-800 overflow-hidden">
+                <img
+                  src="/src/assets/images/facility_science_lab_1796225707025.jpg"
+                  alt="Secondary Matric science students conducting supervised chemistry and biology experiments"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                  onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+                  class="w-full h-full object-cover"
+                />
+                <div class="hidden absolute inset-0 bg-gradient-to-br from-slate-100 to-slate-200 dark:from-slate-800 dark:to-navy-900 flex items-center justify-center p-6 text-center">
+                  <span class="font-display-serif text-xl font-bold text-slate-700 dark:text-slate-200">Secondary / Matric Wing</span>
+                </div>
+              </div>
+              <div class="p-6 sm:p-8 flex-1 flex flex-col justify-between">
+                <div>
+                  <div class="text-xs font-medium text-slate-500 dark:text-slate-400">
+                    <span>04. Grade 9 – Grade 10</span>
+                    <span aria-hidden="true" class="mx-1.5">·</span>
+                    <span>BISE Multan &amp; O-Level Readiness</span>
+                  </div>
+                  <h3 data-i18n="wing4Title" class="ur-prose mt-2 text-xl font-bold text-slate-900 dark:text-white">
+                    Secondary / Matriculation &amp; Science Streams
+                  </h3>
+                  <p class="mt-2.5 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                    Focused BISE Multan Board preparation across Biology, Computer Science, and Humanities streams—backed by weekly test series, past-paper diagnostics, practical labs, and college counseling.
+                  </p>
+                  <ul class="mt-4 pt-4 border-t border-slate-200 dark:border-slate-800 grid grid-cols-2 gap-2 text-xs font-medium text-slate-700 dark:text-slate-300">
+                    <li>Biology &amp; Computer Streams</li>
+                    <li>Physics &amp; Chemistry Labs</li>
+                    <li>Weekly Board Test Series</li>
+                    <li>FSc / ICS Career Counseling</li>
+                  </ul>
+                </div>
+                <div class="mt-6">
+                  <button
+                    type="button"
+                    onclick="selectProgramForAdmission('Matriculation (Grade 9 - 10)')"
+                    data-i18n="inquireBtn"
+                    class="w-full sm:w-auto inline-flex items-center justify-center px-5 py-2.5 text-sm font-semibold text-white bg-navy-800 hover:bg-navy-900 dark:bg-scholar-600 dark:hover:bg-scholar-500 rounded-lg transition-colors whitespace-nowrap"
+                  >
+                    Inquire for This Class
+                  </button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           5. CAMPUS FACILITIES & LEARNING ENVIRONMENT
+           ================================================================ -->
+      <section id="facilities" class="py-16 lg:py-24 bg-slate-50 dark:bg-navy-900/40 border-y border-slate-200 dark:border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="max-w-2xl">
+            <p class="text-xs font-semibold tracking-wider text-navy-800 dark:text-scholar-500 uppercase" data-i18n="facilitiesKicker">
+              Canal Road Purpose-Built Campus
+            </p>
+            <h2
+              data-i18n="facilitiesTitle"
+              class="ur-prose headline-balance mt-2 font-display-serif text-3xl sm:text-4xl font-bold text-slate-900 dark:text-white"
+            >
+              Campus Facilities &amp; Learning Environment
+            </h2>
+            <p data-i18n="facilitiesSubtitle" class="ur-prose mt-3 text-base text-slate-600 dark:text-slate-300 leading-relaxed">
+              Designed for focused study, hands-on scientific discovery, and complete student safety throughout the school day.
+            </p>
+          </div>
+
+          <!-- Asymmetric Feature Showcase: Featured Library Photo (#6 Unique .jpg) + 5 Structured Facility Cards -->
+          <div class="mt-12 grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8">
+            <!-- Featured Visual Card (Library .jpg #6) -->
+            <div class="lg:col-span-5 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-navy-900 overflow-hidden flex flex-col">
+              <div class="relative aspect-[4/3] bg-slate-200 dark:bg-slate-800">
+                <img
+                  src="/src/assets/images/facility_school_library_1796225709057.jpg"
+                  alt="Well-stocked academic library and silent reading room at The Savvy School Burewala"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                  onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+                  class="w-full h-full object-cover"
+                />
+                <div class="hidden absolute inset-0 bg-gradient-to-br from-slate-100 to-amber-50 dark:from-slate-800 dark:to-navy-900 flex items-center justify-center p-6 text-center">
+                  <span class="font-display-serif text-xl font-bold text-slate-700 dark:text-slate-200">Academic Library &amp; Reading Hall</span>
+                </div>
+              </div>
+              <div class="p-6 sm:p-8 flex-1 flex flex-col justify-between">
+                <div>
+                  <p class="text-xs font-medium text-slate-500 dark:text-slate-400">Resource Center · Reading Habit</p>
+                  <h3 class="mt-2 text-xl font-bold text-slate-900 dark:text-white">Well-Stocked Academic Library</h3>
+                  <p class="mt-2.5 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                    Curated collection of Urdu and English literature, Oxford readers, encyclopedias, Islamic history, and BISE reference guides for supervised weekly reading periods.
+                  </p>
+                </div>
+                <p class="mt-5 pt-4 border-t border-slate-200 dark:border-slate-800 text-xs font-semibold text-navy-800 dark:text-scholar-500">
+                  3,200+ Reference Books &amp; Graded Readers
+                </p>
+              </div>
+            </div>
+
+            <!-- 5 Clean Architectural Facility Cards (Bespoke SVG Icons — Zero Duplicate Images) -->
+            <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-6">
+              <div class="rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-navy-900 p-6 flex flex-col justify-between">
+                <div>
+                  <div class="w-10 h-10 rounded-lg bg-slate-100 dark:bg-slate-800 text-navy-800 dark:text-scholar-500 flex items-center justify-center">
+                    <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M9 3v2m6-2v2M9 5h6m-5 0v5.5L6.5 17A2.5 2.5 0 008.7 20.5h6.6A2.5 2.5 0 0017.5 17L14 10.5V5" />
+                    </svg>
+                  </div>
+                  <h3 class="mt-4 text-lg font-bold text-slate-900 dark:text-white">Modern Science Laboratories</h3>
+                  <p class="mt-2 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                    Dedicated Physics, Chemistry, and Biology apparatus stations enabling practical Matric board experiments under faculty supervision.
+                  </p>
+                </div>
+              </div>
+
+              <div class="rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-navy-900 p-6 flex flex-col justify-between">
+                <div>
+                  <div class="w-10 h-10 rounded-lg bg-slate-100 dark:bg-slate-800 text-navy-800 dark:text-scholar-500 flex items-center justify-center">
+                    <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                    </svg>
+                  </div>
+                  <h3 class="mt-4 text-lg font-bold text-slate-900 dark:text-white">Smart Computer &amp; IT Lab</h3>
+                  <p class="mt-2 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                    Individual desktop workstations with high-speed internet and multimedia projectors for ICT, C/HTML foundations, and digital assessments.
+                  </p>
+                </div>
+              </div>
+
+              <div class="rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-navy-900 p-6 flex flex-col justify-between">
+                <div>
+                  <div class="w-10 h-10 rounded-lg bg-slate-100 dark:bg-slate-800 text-emerald-700 dark:text-emerald-400 flex items-center justify-center">
+                    <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M8 17h8M8 17a2 2 0 11-4 0 2 2 0 014 0zm8 0a2 2 0 104 0 2 2 0 00-4 0zM4 17V9a2 2 0 012-2h9l4 4v6M4 11h14" />
+                    </svg>
+                  </div>
+                  <h3 class="mt-4 text-lg font-bold text-slate-900 dark:text-white">Safe School Transport Service</h3>
+                  <p class="mt-2 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                    Dedicated campus vans covering Canal Garden, Model Town, Vehari Road, College Town, and surrounding Burewala sectors with verified drivers.
+                  </p>
+                </div>
+              </div>
+
+              <div class="rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-navy-900 p-6 flex flex-col justify-between">
+                <div>
+                  <div class="w-10 h-10 rounded-lg bg-slate-100 dark:bg-slate-800 text-scholar-700 dark:text-scholar-500 flex items-center justify-center">
+                    <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v18m9-9H3m15.364 6.364l-12.728-12.728m0 12.728l12.728-12.728" />
+                    </svg>
+                  </div>
+                  <h3 class="mt-4 text-lg font-bold text-slate-900 dark:text-white">Sports Ground &amp; Co-Curriculars</h3>
+                  <p class="mt-2 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                    Structured physical education, inter-house cricket and badminton tournaments, Qirat &amp; Naat competitions, and bilingual declamation contests.
+                  </p>
+                </div>
+              </div>
+
+              <div class="sm:col-span-2 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-navy-900 p-6 flex flex-col sm:flex-row sm:items-center gap-5">
+                <div class="w-11 h-11 rounded-lg bg-slate-100 dark:bg-slate-800 text-navy-800 dark:text-scholar-500 flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="text-lg font-bold text-slate-900 dark:text-white">24/7 CCTV Security, Filtered Water &amp; Solar Backup Power</h3>
+                  <p class="mt-1.5 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                    Gated entry monitoring, female reception &amp; Montessori attendants, RO chilled drinking water stations, and uninterrupted solar/generator backup so summer classes continue comfortably.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           6. BOARD RESULTS, TOP ACHIEVERS & ANIMATED SCHOOL METRICS
+           ================================================================ -->
+      <section id="results" class="py-16 lg:py-24 bg-white dark:bg-navy-950">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6">
+            <div class="max-w-2xl">
+              <p class="text-xs font-semibold tracking-wider text-emerald-700 dark:text-emerald-400 uppercase" data-i18n="resultsKicker">
+                BISE Multan Excellence &amp; Merit Scholarships
+              </p>
+              <h2
+                data-i18n="resultsTitle"
+                class="ur-prose headline-balance mt-2 font-display-serif text-3xl sm:text-4xl font-bold text-slate-900 dark:text-white"
+              >
+                Academic Track Record &amp; Position Holders
+              </h2>
+            </div>
+            <p class="text-sm text-slate-600 dark:text-slate-300 max-w-md">
+              Merit-based fee concessions up to 100% are awarded annually to high achievers in Matriculation and annual scholarship assessments.
+            </p>
+          </div>
+
+          <!-- 4 Animated School Statistics Counters -->
+          <div id="stats-grid" class="mt-10 grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+            <div class="rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50/80 dark:bg-navy-900/60 p-6">
+              <p class="font-mono tabular-nums text-3xl sm:text-4xl font-bold text-navy-800 dark:text-scholar-500">
+                <span class="stat-counter" data-target="12" data-suffix="+">12+</span>
+              </p>
+              <p class="mt-2 text-sm font-semibold text-slate-900 dark:text-white" data-i18n="statYears">Years of Academic Service</p>
+              <p class="mt-1 text-xs text-slate-500 dark:text-slate-400">Serving Burewala families</p>
+            </div>
+
+            <div class="rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50/80 dark:bg-navy-900/60 p-6">
+              <p class="font-mono tabular-nums text-3xl sm:text-4xl font-bold text-navy-800 dark:text-scholar-500">
+                <span class="stat-counter" data-target="850" data-suffix="+">850+</span>
+              </p>
+              <p class="mt-2 text-sm font-semibold text-slate-900 dark:text-white" data-i18n="statStudents">Enrolled Students</p>
+              <p class="mt-1 text-xs text-slate-500 dark:text-slate-400">Playgroup through Grade 10</p>
+            </div>
+
+            <div class="rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50/80 dark:bg-navy-900/60 p-6">
+              <p class="font-mono tabular-nums text-3xl sm:text-4xl font-bold text-navy-800 dark:text-scholar-500">
+                <span class="stat-counter" data-target="48" data-suffix="+">48+</span>
+              </p>
+              <p class="mt-2 text-sm font-semibold text-slate-900 dark:text-white" data-i18n="statFaculty">Qualified Faculty</p>
+              <p class="mt-1 text-xs text-slate-500 dark:text-slate-400">Subject specialists &amp; Montessori leads</p>
+            </div>
+
+            <div class="rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50/80 dark:bg-navy-900/60 p-6">
+              <p class="font-mono tabular-nums text-3xl sm:text-4xl font-bold text-emerald-700 dark:text-emerald-400">
+                <span class="stat-counter" data-target="100" data-suffix="%">100%</span>
+              </p>
+              <p class="mt-2 text-sm font-semibold text-slate-900 dark:text-white" data-i18n="statPass">Board Pass Rate</p>
+              <p class="mt-1 text-xs text-slate-500 dark:text-slate-400">Consistent A+ &amp; A grades in BISE</p>
+            </div>
+          </div>
+
+          <!-- Top Achievers / Honor Roll Cards -->
+          <div class="mt-10 grid grid-cols-1 md:grid-cols-3 gap-6">
+            <article class="rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-navy-900 p-6">
+              <div class="flex items-center justify-between gap-4">
+                <div class="flex items-center gap-3.5">
+                  <div class="w-12 h-12 rounded-full bg-navy-800 dark:bg-scholar-600 text-white font-display-serif text-lg font-bold flex items-center justify-center shrink-0">
+                    AF
+                  </div>
+                  <div>
+                    <h3 class="text-base font-bold text-slate-900 dark:text-white">Ayesha Fatima</h3>
+                    <p class="text-xs text-slate-500 dark:text-slate-400">Matric Science (Biology)</p>
+                  </div>
+                </div>
+                <span class="font-mono tabular-nums text-lg font-bold text-emerald-700 dark:text-emerald-400">1062 / 1100</span>
+              </div>
+              <p class="mt-4 pt-4 border-t border-slate-200 dark:border-slate-800 text-xs text-slate-600 dark:text-slate-300">
+                96.5% · A+ Distinction · 100% Merit Scholarship Recipient
+              </p>
+            </article>
+
+            <article class="rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-navy-900 p-6">
+              <div class="flex items-center justify-between gap-4">
+                <div class="flex items-center gap-3.5">
+                  <div class="w-12 h-12 rounded-full bg-navy-800 dark:bg-scholar-600 text-white font-display-serif text-lg font-bold flex items-center justify-center shrink-0">
+                    HZ
+                  </div>
+                  <div>
+                    <h3 class="text-base font-bold text-slate-900 dark:text-white">Hamza Zafar</h3>
+                    <p class="text-xs text-slate-500 dark:text-slate-400">Matric Computer Science</p>
+                  </div>
+                </div>
+                <span class="font-mono tabular-nums text-lg font-bold text-emerald-700 dark:text-emerald-400">1044 / 1100</span>
+              </div>
+              <p class="mt-4 pt-4 border-t border-slate-200 dark:border-slate-800 text-xs text-slate-600 dark:text-slate-300">
+                94.9% · A+ Distinction · District Science Quiz Finalist
+              </p>
+            </article>
+
+            <article class="rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-navy-900 p-6">
+              <div class="flex items-center justify-between gap-4">
+                <div class="flex items-center gap-3.5">
+                  <div class="w-12 h-12 rounded-full bg-navy-800 dark:bg-scholar-600 text-white font-display-serif text-lg font-bold flex items-center justify-center shrink-0">
+                    MR
+                  </div>
+                  <div>
+                    <h3 class="text-base font-bold text-slate-900 dark:text-white">Mahnoor Raza</h3>
+                    <p class="text-xs text-slate-500 dark:text-slate-400">Grade 8 Pre-Matric Topper</p>
+                  </div>
+                </div>
+                <span class="font-mono tabular-nums text-lg font-bold text-emerald-700 dark:text-emerald-400">95.8%</span>
+              </div>
+              <p class="mt-4 pt-4 border-t border-slate-200 dark:border-slate-800 text-xs text-slate-600 dark:text-slate-300">
+                First Position in Middle Wing · English Declamation Winner
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           7. ONLINE ADMISSION INQUIRY FORM + INSTANT WHATSAPP DISPATCH
+           ================================================================ -->
+      <section id="admission-form" class="py-16 lg:py-24 bg-slate-50 dark:bg-navy-900/40 border-y border-slate-200 dark:border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+            <!-- Left Admission Guide & Scholarship Highlights -->
+            <div class="lg:col-span-5">
+              <p class="text-xs font-semibold tracking-wider text-navy-800 dark:text-scholar-500 uppercase" data-i18n="formKicker">
+                Session 2026–2027 Registration
+              </p>
+              <h2
+                data-i18n="formTitle"
+                class="ur-prose headline-balance mt-2 font-display-serif text-3xl sm:text-4xl font-bold text-slate-900 dark:text-white"
+              >
+                Online Admission Inquiry &amp; Instant WhatsApp Dispatch
+              </h2>
+              <p data-i18n="formSubtitle" class="ur-prose mt-3 text-base text-slate-600 dark:text-slate-300 leading-relaxed">
+                Complete the registration inquiry below to schedule a campus visit and admission assessment. After submitting, dispatch your filled form directly to our Burewala admission office via WhatsApp.
+              </p>
+
+              <div class="mt-8 space-y-5 pt-6 border-t border-slate-200 dark:border-slate-800">
+                <div>
+                  <h3 class="text-sm font-bold text-slate-900 dark:text-white">01. Admission Assessment &amp; Interview</h3>
+                  <p class="mt-1 text-sm text-slate-600 dark:text-slate-300">
+                    Friendly oral readiness check for Montessori and written placement test in English, Math, and Science for Grade 1 to Grade 9.
+                  </p>
+                </div>
+                <div>
+                  <h3 class="text-sm font-bold text-slate-900 dark:text-white">02. Sibling &amp; Merit Concessions</h3>
+                  <p class="mt-1 text-sm text-slate-600 dark:text-slate-300">
+                    Special fee concessions for siblings, Hafiz-e-Quran students, and merit scholarship holders.
+                  </p>
+                </div>
+                <div class="pt-2 flex flex-wrap gap-3">
+                  <a
+                    href="tel:+923002725111"
+                    dir="ltr"
+                    class="inline-flex items-center gap-2 px-4 py-2.5 text-sm font-semibold rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-navy-900 text-slate-900 dark:text-white hover:border-navy-800 transition-colors tabular-nums"
+                  >
+                    Call: +92 300 2725111
+                  </a>
+                  <a
+                    href="tel:+923017299665"
+                    dir="ltr"
+                    class="inline-flex items-center gap-2 px-4 py-2.5 text-sm font-semibold rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-navy-900 text-slate-900 dark:text-white hover:border-navy-800 transition-colors tabular-nums"
+                  >
+                    Alt: +92 301 7299665
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Form Surface -->
+            <div class="lg:col-span-7 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-navy-900 p-6 sm:p-8 shadow-sm">
+              <form id="inquiry-form" novalidate class="space-y-5">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                  <div>
+                    <label for="studentName" data-i18n="lblStudentName" class="block text-sm font-semibold text-slate-800 dark:text-slate-200 mb-1.5">
+                      Student Full Name *
+                    </label>
+                    <input
+                      type="text"
+                      id="studentName"
+                      name="studentName"
+                      required
+                      placeholder="e.g., Muhammad Bilal"
+                      class="w-full px-3.5 py-2.5 text-sm rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-navy-950 text-slate-900 dark:text-white placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-navy-800 dark:focus:ring-scholar-500"
+                    />
+                  </div>
+
+                  <div>
+                    <label for="guardianName" data-i18n="lblGuardianName" class="block text-sm font-semibold text-slate-800 dark:text-slate-200 mb-1.5">
+                      Father / Guardian Name *
+                    </label>
+                    <input
+                      type="text"
+                      id="guardianName"
+                      name="guardianName"
+                      required
+                      placeholder="e.g., Tariq Mahmood"
+                      class="w-full px-3.5 py-2.5 text-sm rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-navy-950 text-slate-900 dark:text-white placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-navy-800 dark:focus:ring-scholar-500"
+                    />
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                  <div>
+                    <label for="phoneNumber" data-i18n="lblPhone" class="block text-sm font-semibold text-slate-800 dark:text-slate-200 mb-1.5">
+                      Phone / WhatsApp Number *
+                    </label>
+                    <input
+                      type="tel"
+                      id="phoneNumber"
+                      name="phoneNumber"
+                      dir="ltr"
+                      required
+                      placeholder="0300-2725111 or +92 300 2725111"
+                      class="w-full px-3.5 py-2.5 text-sm rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-navy-950 text-slate-900 dark:text-white placeholder:text-slate-400 tabular-nums focus:outline-none focus:ring-2 focus:ring-navy-800 dark:focus:ring-scholar-500"
+                    />
+                  </div>
+
+                  <div>
+                    <label for="gradeLevel" data-i18n="lblClass" class="block text-sm font-semibold text-slate-800 dark:text-slate-200 mb-1.5">
+                      Applying for Class / Grade *
+                    </label>
+                    <select
+                      id="gradeLevel"
+                      name="gradeLevel"
+                      required
+                      class="w-full px-3.5 py-2.5 text-sm rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-navy-950 text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-navy-800 dark:focus:ring-scholar-500"
+                    >
+                      <option value="">Select Class / Wing</option>
+                      <option value="Playgroup / Montessori">Playgroup / Montessori (Early Years)</option>
+                      <option value="Nursery">Nursery</option>
+                      <option value="Prep / KG">Prep / Kindergarten</option>
+                      <option value="Primary (Grade 1 - 5)">Primary Wing (Grade 1 – Grade 5)</option>
+                      <option value="Middle (Grade 6 - 8)">Middle School Wing (Grade 6 – Grade 8)</option>
+                      <option value="Matriculation (Grade 9 - 10)">Secondary / Matric (Grade 9 – Grade 10)</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                  <div>
+                    <label for="previousSchool" data-i18n="lblPrevSchool" class="block text-sm font-semibold text-slate-800 dark:text-slate-200 mb-1.5">
+                      Previous School (Optional)
+                    </label>
+                    <input
+                      type="text"
+                      id="previousSchool"
+                      name="previousSchool"
+                      placeholder="Current / last attended school"
+                      class="w-full px-3.5 py-2.5 text-sm rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-navy-950 text-slate-900 dark:text-white placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-navy-800 dark:focus:ring-scholar-500"
+                    />
+                  </div>
+
+                  <div>
+                    <label for="transportRequired" data-i18n="lblTransport" class="block text-sm font-semibold text-slate-800 dark:text-slate-200 mb-1.5">
+                      School Transport Required?
+                    </label>
+                    <select
+                      id="transportRequired"
+                      name="transportRequired"
+                      class="w-full px-3.5 py-2.5 text-sm rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-navy-950 text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-navy-800 dark:focus:ring-scholar-500"
+                    >
+                      <option value="No">No — Drop-off by Parent</option>
+                      <option value="Yes">Yes — Van Service Needed</option>
+                    </select>
+                  </div>
+                </div>
+
+                <!-- Validation Error Banner (Explicit Text + Icon, Not Color Alone) -->
+                <div
+                  id="form-error"
+                  role="alert"
+                  class="hidden rounded-lg border border-red-300 dark:border-red-800 bg-red-50 dark:bg-red-950/50 px-4 py-3 text-sm text-red-800 dark:text-red-200 flex items-start gap-2.5"
+                >
+                  <svg class="w-4 h-4 mt-0.5 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z" />
+                  </svg>
+                  <span id="form-error-text">Please complete all required fields with a valid Pakistani mobile number.</span>
+                </div>
+
+                <div class="pt-2 flex flex-col sm:flex-row gap-3">
+                  <button
+                    type="submit"
+                    data-i18n="btnSubmitAdmission"
+                    class="flex-1 inline-flex items-center justify-center px-6 py-3.5 text-sm font-semibold text-white bg-navy-800 hover:bg-navy-900 dark:bg-scholar-600 dark:hover:bg-scholar-500 rounded-lg transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-navy-800"
+                  >
+                    Submit Admission Inquiry
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           8. PARENT REVIEWS & COMMUNITY FEEDBACK (Authentic Local Context)
+           ================================================================ -->
+      <section id="reviews" class="py-16 lg:py-24 bg-white dark:bg-navy-950">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-6">
+            <div class="max-w-2xl">
+              <p class="text-xs font-semibold tracking-wider text-navy-800 dark:text-scholar-500 uppercase" data-i18n="reviewsKicker">
+                Burewala Parents &amp; Community Feedback
+              </p>
+              <h2
+                data-i18n="reviewsTitle"
+                class="ur-prose headline-balance mt-2 font-display-serif text-3xl sm:text-4xl font-bold text-slate-900 dark:text-white"
+              >
+                Trusted by Families Across Burewala
+              </h2>
+            </div>
+            <div class="text-sm text-slate-600 dark:text-slate-300">
+              <span class="font-mono tabular-nums font-bold text-slate-900 dark:text-white text-lg">4.7 / 5.0</span>
+              <span class="mx-1.5 text-slate-400">·</span>
+              <span>Google Maps &amp; Local Directories</span>
+            </div>
+          </div>
+
+          <div class="mt-10 grid grid-cols-1 md:grid-cols-3 gap-6">
+            <article class="rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-navy-900/50 p-6 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center gap-1 text-scholar-600 dark:text-scholar-500" aria-label="5 out of 5 stars">
+                  <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
+                  <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
+                  <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
+                  <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
+                  <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
+                </div>
+                <p class="mt-4 text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
+                  "The Canal Road campus has a peaceful atmosphere away from city congestion. Both my children improved noticeably in spoken English and Mathematics within two terms, and the teachers stay in regular touch with parents."
+                </p>
+              </div>
+              <div class="mt-6 pt-4 border-t border-slate-200 dark:border-slate-800 flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-slate-200 dark:bg-slate-800 text-slate-800 dark:text-slate-200 font-semibold text-sm flex items-center justify-center shrink-0">
+                  MS
+                </div>
+                <div>
+                  <p class="text-sm font-bold text-slate-900 dark:text-white">Muhammad Salman</p>
+                  <p class="text-xs text-slate-500 dark:text-slate-400">Parent · Canal Garden, Burewala</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-navy-900/50 p-6 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center gap-1 text-scholar-600 dark:text-scholar-500" aria-label="5 out of 5 stars">
+                  <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
+                  <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
+                  <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
+                  <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
+                  <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
+                </div>
+                <p class="mt-4 text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
+                  "Clean classrooms, disciplined assembly, and genuine attention to character building alongside Matric board preparation. The administration responds quickly whenever parents have questions."
+                </p>
+              </div>
+              <div class="mt-6 pt-4 border-t border-slate-200 dark:border-slate-800 flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-slate-200 dark:bg-slate-800 text-slate-800 dark:text-slate-200 font-semibold text-sm flex items-center justify-center shrink-0">
+                  SK
+                </div>
+                <div>
+                  <p class="text-sm font-bold text-slate-900 dark:text-white">Saima Khalid</p>
+                  <p class="text-xs text-slate-500 dark:text-slate-400">Parent · Model Town, Burewala</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-navy-900/50 p-6 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center gap-1 text-scholar-600 dark:text-scholar-500" aria-label="4.5 out of 5 stars">
+                  <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
+                  <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
+                  <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
+                  <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
+                  <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
+                </div>
+                <p class="mt-4 text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
+                  "Strong computer lab practicals and monthly test reports helped me score above 94% in BISE Multan Matriculation. Teachers always stay back to clear science concepts before board exams."
+                </p>
+              </div>
+              <div class="mt-6 pt-4 border-t border-slate-200 dark:border-slate-800 flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-slate-200 dark:bg-slate-800 text-slate-800 dark:text-slate-200 font-semibold text-sm flex items-center justify-center shrink-0">
+                  UA
+                </div>
+                <div>
+                  <p class="text-sm font-bold text-slate-900 dark:text-white">Usman Arshad</p>
+                  <p class="text-xs text-slate-500 dark:text-slate-400">Alumnus · Green View, Burewala</p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           9. VISIT OUR CAMPUS — INTERACTIVE GOOGLE MAPS LOCATION & TIMINGS
+           ================================================================ -->
+      <section id="campus-map" class="py-16 lg:py-24 bg-slate-50 dark:bg-navy-900/40 border-t border-slate-200 dark:border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="max-w-2xl">
+            <p class="text-xs font-semibold tracking-wider text-navy-800 dark:text-scholar-500 uppercase" data-i18n="mapKicker">
+              Burewala, District Vehari, Punjab
+            </p>
+            <h2
+              data-i18n="mapTitle"
+              class="ur-prose headline-balance mt-2 font-display-serif text-3xl sm:text-4xl font-bold text-slate-900 dark:text-white"
+            >
+              Visit Our Campus
+            </h2>
+            <p class="mt-3 text-base text-slate-600 dark:text-slate-300">
+              Parents are welcome to visit the Burewala Campus admission office during school hours for a guided tour of classrooms and laboratories.
+            </p>
+          </div>
+
+          <div class="mt-10 grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-stretch">
+            <!-- Interactive Embedded Google Map -->
+            <div class="lg:col-span-7 rounded-xl overflow-hidden border border-slate-200 dark:border-slate-800 bg-slate-200 dark:bg-slate-800 min-h-[360px] lg:min-h-[460px]">
+              <iframe
+                title="Google Map Location for The Savvy School Burewala Campus, Canal Road, Burewala"
+                src="https://maps.google.com/maps?q=The+Savvy+School+Burewala+Campus,+Canal+Road,+Burewala&t=&z=16&ie=UTF8&iwloc=&output=embed"
+                class="w-full h-full min-h-[360px] lg:min-h-[460px] border-0"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                allowfullscreen
+              ></iframe>
+            </div>
+
+            <!-- Campus Info Card -->
+            <div class="lg:col-span-5 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-navy-900 p-6 sm:p-8 flex flex-col justify-between">
+              <div class="space-y-6">
+                <div>
+                  <h3 class="font-display-serif text-2xl font-bold text-slate-900 dark:text-white">
+                    The Savvy School — Burewala Campus
+                  </h3>
+                  <p class="mt-1.5 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                    Near Canal Garden &amp; Green View, Canal Road, Burewala, District Vehari, Punjab, Pakistan
+                  </p>
+                </div>
+
+                <!-- School Opening & Closing Hours -->
+                <div class="pt-5 border-t border-slate-200 dark:border-slate-800">
+                  <h4 class="text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400" data-i18n="hoursHeading">
+                    Campus Opening &amp; Closing Hours
+                  </h4>
+                  <dl class="mt-3 space-y-2 text-sm">
+                    <div class="flex items-center justify-between gap-4">
+                      <dt class="text-slate-600 dark:text-slate-300">Monday – Thursday</dt>
+                      <dd class="font-mono tabular-nums font-semibold text-slate-900 dark:text-white">8:00 AM – 2:00 PM</dd>
+                    </div>
+                    <div class="flex items-center justify-between gap-4">
+                      <dt class="text-slate-600 dark:text-slate-300">Friday</dt>
+                      <dd class="font-mono tabular-nums font-semibold text-slate-900 dark:text-white">8:00 AM – 12:00 PM</dd>
+                    </div>
+                    <div class="flex items-center justify-between gap-4">
+                      <dt class="text-slate-600 dark:text-slate-300">Saturday</dt>
+                      <dd class="font-mono tabular-nums font-semibold text-slate-900 dark:text-white">8:00 AM – 2:00 PM</dd>
+                    </div>
+                    <div class="flex items-center justify-between gap-4">
+                      <dt class="text-slate-600 dark:text-slate-300">Sunday</dt>
+                      <dd class="font-semibold text-slate-500 dark:text-slate-400">Closed</dd>
+                    </div>
+                  </dl>
+                </div>
+
+                <!-- Direct Contact Links -->
+                <div class="pt-5 border-t border-slate-200 dark:border-slate-800 space-y-2.5 text-sm">
+                  <div class="flex items-center justify-between gap-3">
+                    <span class="text-slate-600 dark:text-slate-400">Official WhatsApp &amp; Call</span>
+                    <a href="tel:+923002725111" dir="ltr" class="font-mono tabular-nums font-semibold text-navy-800 dark:text-scholar-500 hover:underline">
+                      +92 300 2725111
+                    </a>
+                  </div>
+                  <div class="flex items-center justify-between gap-3">
+                    <span class="text-slate-600 dark:text-slate-400">Admission Office</span>
+                    <a href="tel:+923017299665" dir="ltr" class="font-mono tabular-nums font-semibold text-navy-800 dark:text-scholar-500 hover:underline">
+                      +92 301 7299665
+                    </a>
+                  </div>
+                  <div class="flex items-center justify-between gap-3">
+                    <span class="text-slate-600 dark:text-slate-400">Email</span>
+                    <a href="mailto:Savvyschoolbrw@gmail.com" class="font-medium text-slate-800 dark:text-slate-200 hover:underline truncate">
+                      Savvyschoolbrw@gmail.com
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Action Buttons -->
+              <div class="mt-7 pt-5 border-t border-slate-200 dark:border-slate-800 flex flex-col gap-3">
+                <a
+                  href="https://maps.app.goo.gl/j6534NJ49L81e2U86"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-i18n="btnDirections"
+                  class="w-full inline-flex items-center justify-center gap-2 px-5 py-3 text-sm font-semibold text-white bg-navy-800 hover:bg-navy-900 dark:bg-scholar-600 dark:hover:bg-scholar-500 rounded-lg transition-colors"
+                >
+                  <svg class="w-4 h-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                  </svg>
+                  Get Directions on Google Maps
+                </a>
+
+                <div class="grid grid-cols-2 gap-3">
+                  <a
+                    href="tel:+923002725111"
+                    class="inline-flex items-center justify-center px-4 py-2.5 text-sm font-semibold rounded-lg border border-slate-300 dark:border-slate-700 text-slate-800 dark:text-slate-100 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors"
+                  >
+                    Direct Call
+                  </a>
+                  <a
+                    href="https://wa.me/923002725111?text=Assalam-o-Alaikum%2C%20please%20share%20campus%20visit%20timings%20and%20admission%20details%20for%20The%20Savvy%20School%20Burewala."
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="inline-flex items-center justify-center px-4 py-2.5 text-sm font-semibold rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white transition-colors"
+                  >
+                    WhatsApp Desk
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ================================================================
+         10. QUIET ACADEMIC FOOTER
+         ================================================================ -->
+    <footer class="bg-navy-900 text-slate-300 border-t border-slate-800">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-8 lg:gap-12">
+          <div class="md:col-span-5">
+            <div class="flex items-center gap-2.5 text-white">
+              <svg class="w-7 h-7 text-scholar-500 shrink-0" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+                <path d="M20 3L5 9.5V19.5C5 28.4 11.4 35.9 20 38C28.6 35.9 35 28.4 35 19.5V9.5L20 3Z" stroke="currentColor" stroke-width="2.2" />
+                <path d="M13.5 16.5L20 13.5L26.5 16.5L20 19.5L13.5 16.5Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+              </svg>
+              <span class="font-display-serif text-2xl font-bold">The Savvy School</span>
+            </div>
+            <p class="mt-3 text-sm text-slate-400 leading-relaxed max-w-sm">
+              Burewala Campus (Canal Campus) — Near Canal Garden &amp; Green View, Canal Road, Burewala, District Vehari, Punjab, Pakistan.
+            </p>
+            <p class="mt-3 text-xs text-slate-400">
+              Principal: M. Amjad Shahzad · Email: <a href="mailto:Savvyschoolbrw@gmail.com" class="hover:text-white underline">Savvyschoolbrw@gmail.com</a>
+            </p>
+          </div>
+
+          <div class="md:col-span-3">
+            <h3 class="text-xs font-semibold uppercase tracking-wider text-white">Academic Wings</h3>
+            <ul class="mt-3 space-y-2 text-sm">
+              <li><a href="#programs" class="hover:text-white transition-colors">Montessori &amp; Early Years</a></li>
+              <li><a href="#programs" class="hover:text-white transition-colors">Primary Wing (Grade 1–5)</a></li>
+              <li><a href="#programs" class="hover:text-white transition-colors">Middle Wing (Grade 6–8)</a></li>
+              <li><a href="#programs" class="hover:text-white transition-colors">Matriculation (BISE Multan)</a></li>
+            </ul>
+          </div>
+
+          <div class="md:col-span-4">
+            <h3 class="text-xs font-semibold uppercase tracking-wider text-white">Admissions &amp; Policies</h3>
+            <ul class="mt-3 space-y-2 text-sm">
+              <li><a href="#admission-form" class="hover:text-white transition-colors">Online Admission Inquiry</a></li>
+              <li><a href="#campus-map" class="hover:text-white transition-colors">Campus Map &amp; Timings</a></li>
+              <li>
+                <button type="button" onclick="openPolicyModal('admission')" class="hover:text-white transition-colors text-left">
+                  Admission &amp; Scholarship Policy
+                </button>
+              </li>
+              <li>
+                <button type="button" onclick="openPolicyModal('privacy')" class="hover:text-white transition-colors text-left">
+                  Student &amp; Parent Privacy Policy
+                </button>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="mt-10 pt-6 border-t border-slate-800 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+          <p>&copy; <span id="copyright-year">2026</span> The Savvy School Burewala Campus. All rights reserved.</p>
+          <p>Canal Road, Burewala, Punjab · Digital Campus Portal</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ================================================================
+         11. REGISTRATION CONFIRMATION MODAL (With WhatsApp Dispatch)
+         ================================================================ -->
+    <div id="confirmation-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="confirm-modal-title">
+      <div class="fixed inset-0 bg-slate-950/70 backdrop-blur-xs" onclick="closeConfirmationModal()"></div>
+      <div class="relative w-full max-w-lg rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-navy-900 p-6 sm:p-8 shadow-2xl">
+        <div class="flex items-start justify-between gap-4">
+          <div class="w-11 h-11 rounded-full bg-emerald-100 dark:bg-emerald-900/40 text-emerald-700 dark:text-emerald-400 flex items-center justify-center shrink-0">
+            <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+            </svg>
+          </div>
+          <button
+            type="button"
+            onclick="closeConfirmationModal()"
+            aria-label="Close confirmation modal"
+            class="w-9 h-9 rounded-lg border border-slate-200 dark:border-slate-700 text-slate-500 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 flex items-center justify-center"
+          >
+            <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+
+        <h3 id="confirm-modal-title" class="mt-4 font-display-serif text-2xl font-bold text-slate-900 dark:text-white">
+          Admission Inquiry Registered
+        </h3>
+        <p class="mt-1.5 text-sm text-slate-600 dark:text-slate-300">
+          Your inquiry slip has been generated. Click below to send these details directly to The Savvy School Burewala Campus on WhatsApp for priority scheduling.
+        </p>
+
+        <div id="confirm-summary" class="mt-5 rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-navy-950 p-4 text-sm space-y-1.5 text-slate-700 dark:text-slate-200"></div>
+
+        <div class="mt-6 flex flex-col sm:flex-row gap-3">
+          <a
+            id="whatsapp-dispatch-link"
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="flex-1 inline-flex items-center justify-center gap-2 px-5 py-3 text-sm font-semibold text-white bg-emerald-600 hover:bg-emerald-700 rounded-lg transition-colors"
+          >
+            Send Admission Form on WhatsApp
+          </a>
+          <button
+            type="button"
+            onclick="closeConfirmationModal()"
+            class="px-5 py-3 text-sm font-semibold rounded-lg border border-slate-300 dark:border-slate-700 text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors"
+          >
+            Close
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ================================================================
+         12. POLICY MODAL (Admission Policy & Privacy Policy)
+         ================================================================ -->
+    <div id="policy-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="policy-modal-title">
+      <div class="fixed inset-0 bg-slate-950/70 backdrop-blur-xs" onclick="closePolicyModal()"></div>
+      <div class="relative w-full max-w-xl rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-navy-900 p-6 sm:p-8 shadow-2xl max-h-[85vh] overflow-y-auto">
+        <div class="flex items-center justify-between gap-4 pb-4 border-b border-slate-200 dark:border-slate-800">
+          <h3 id="policy-modal-title" class="font-display-serif text-2xl font-bold text-slate-900 dark:text-white">Policy</h3>
+          <button
+            type="button"
+            onclick="closePolicyModal()"
+            aria-label="Close modal"
+            class="w-9 h-9 rounded-lg border border-slate-200 dark:border-slate-700 text-slate-500 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 flex items-center justify-center"
+          >
+            <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+        <div id="policy-modal-body" class="mt-5 space-y-3 text-sm text-slate-600 dark:text-slate-300 leading-relaxed"></div>
+      </div>
+    </div>
+
+    <!-- ================================================================
+         13. VANILLA JAVASCRIPT (Theme, Bilingual EN/Urdu, Stats, WhatsApp)
+         ================================================================ -->
+    <script>
+      (function () {
+        // Dynamic copyright year
+        var yearEl = document.getElementById('copyright-year');
+        if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+        // Bilingual Translation Dictionary (English & Urdu)
+        var translations = {
+          en: {
+            noticeBar: 'Admissions Open for Academic Session 2026–2027 | Limited Seats & Merit Scholarships Available — Apply Online or via WhatsApp (+92 300 2725111)',
+            noticeWhatsapp: 'WhatsApp Admission Desk',
+            navHome: 'Home',
+            navPrograms: 'Programs',
+            navFacilities: 'Facilities',
+            navResults: 'Board Results',
+            navReviews: 'Reviews',
+            navMap: 'Campus Map',
+            ctaApplyHeader: 'Apply Now',
+            heroLocation: 'Burewala Campus · Canal Road',
+            heroRatingLabel: 'Google Rating',
+            heroTitle: 'Shaping Future Leaders Through Quality Education & Character Building',
+            heroSubtitle:
+              'Located along the serene Canal Road near Canal Garden and Green View, The Savvy School Burewala Campus delivers structured Montessori, Primary, Middle, and Matriculation schooling rooted in academic discipline, conceptual science, and Islamic moral values.',
+            ctaApplyHero: 'Apply for Admission 2026–27',
+            ctaExploreHero: 'Explore Academic Programs',
+            heroWhatsappLink: 'WhatsApp Admission Office',
+            stripAddressLabel: 'Campus Location',
+            stripHoursLabel: 'School Timings',
+            stripAffiliationLabel: 'Academic Affiliation',
+            stripPrincipalLabel: 'Campus Leadership',
+            programsKicker: 'Structured Grade Progression',
+            programsTitle: 'Academic Programs & Grade Wings',
+            programsSubtitle:
+              'Every stage builds clear conceptual foundations—combining Oxford-aligned literacy, STEM reasoning, Nazra Quran, and BISE board readiness.',
+            wing1Title: 'Montessori & Early Years',
+            wing2Title: 'Primary School Wing',
+            wing3Title: 'Middle School Wing',
+            wing4Title: 'Secondary / Matriculation & Science Streams',
+            inquireBtn: 'Inquire for This Class',
+            facilitiesKicker: 'Canal Road Purpose-Built Campus',
+            facilitiesTitle: 'Campus Facilities & Learning Environment',
+            facilitiesSubtitle: 'Designed for focused study, hands-on scientific discovery, and complete student safety throughout the school day.',
+            resultsKicker: 'BISE Multan Excellence & Merit Scholarships',
+            resultsTitle: 'Academic Track Record & Position Holders',
+            statYears: 'Years of Academic Service',
+            statStudents: 'Enrolled Students',
+            statFaculty: 'Qualified Faculty',
+            statPass: 'Board Pass Rate',
+            formKicker: 'Session 2026–2027 Registration',
+            formTitle: 'Online Admission Inquiry & Instant WhatsApp Dispatch',
+            formSubtitle:
+              'Complete the registration inquiry below to schedule a campus visit and admission assessment. After submitting, dispatch your filled form directly to our Burewala admission office via WhatsApp.',
+            lblStudentName: 'Student Full Name *',
+            lblGuardianName: 'Father / Guardian Name *',
+            lblPhone: 'Phone / WhatsApp Number *',
+            lblClass: 'Applying for Class / Grade *',
+            lblPrevSchool: 'Previous School (Optional)',
+            lblTransport: 'School Transport Required?',
+            btnSubmitAdmission: 'Submit Admission Inquiry',
+            reviewsKicker: 'Burewala Parents & Community Feedback',
+            reviewsTitle: 'Trusted by Families Across Burewala',
+            mapKicker: 'Burewala, District Vehari, Punjab',
+            mapTitle: 'Visit Our Campus',
+            hoursHeading: 'Campus Opening & Closing Hours',
+            btnDirections: 'Get Directions on Google Maps',
+          },
+          ur: {
+            noticeBar: 'تعلیمی سال 2026–2027 کے لیے داخلے جاری ہیں | محدود نشستیں اور میرٹ اسکالرشپس دستیاب ہیں — آن لائن یا واٹس ایپ پر رابطہ کریں',
+            noticeWhatsapp: 'واٹس ایپ ایڈمیشن ڈیسک',
+            navHome: 'ہوم',
+            navPrograms: 'تعلیمی پروگرام',
+            navFacilities: 'سہولیات',
+            navResults: 'بورڈ نتائج',
+            navReviews: 'والدین کی رائے',
+            navMap: 'کیمپس نقشہ',
+            ctaApplyHeader: 'ابھی اپلائی کریں',
+            heroLocation: 'بوریوالہ کیمپس · کینال روڈ',
+            heroRatingLabel: 'گوگل ریٹنگ',
+            heroTitle: 'معیاری تعلیم اور کردار سازی کے ذریعے روشن مستقبل کی تعمیر',
+            heroSubtitle:
+              'کینال گارڈن اور گرین ویو کے قریب پرُسکون کینال روڈ بوریوالہ پر واقع، دی سیوی اسکول مونٹیسری سے میٹرک (BISE ملتان) تک جدید سائنسی تعلیم، انگریزی مہارت اور اسلامی اقدار کا حسین امتزاج فراہم کرتا ہے۔',
+            ctaApplyHero: 'داخلہ فارم 2026–27 پُر کریں',
+            ctaExploreHero: 'تعلیمی پروگرام دیکھیں',
+            heroWhatsappLink: 'واٹس ایپ ایڈمیشن آفس',
+            stripAddressLabel: 'کیمپس کا پتہ',
+            stripHoursLabel: 'اسکول کے اوقات',
+            stripAffiliationLabel: 'تعلیمی الحاق',
+            stripPrincipalLabel: 'پرنسپل',
+            programsKicker: 'منظم تعلیمی مراحل',
+            programsTitle: 'تعلیمی پروگرام اور کلاس ونگز',
+            programsSubtitle: 'ہر مرحلہ بچوں کی فکری، سائنسی اور اخلاقی بنیاد مضبوط بنانے کے لیے مرتب کیا گیا ہے۔',
+            wing1Title: 'مونٹیسری اور ابتدائی تعلیم (پلے گروپ تا پریپ)',
+            wing2Title: 'پرائمری ونگ (جماعت اول تا پنجم)',
+            wing3Title: 'مڈل اسکول ونگ (جماعت ششم تا ہشتم)',
+            wing4Title: 'میٹرک اور سائنس اسٹریمز (جماعت نہم و دہم)',
+            inquireBtn: 'اس کلاس کے لیے معلومات لیں',
+            facilitiesKicker: 'کینال روڈ مقصد کے مطابق تعمیر شدہ کیمپس',
+            facilitiesTitle: 'کیمپس کی سہولیات اور تعلیمی ماحول',
+            facilitiesSubtitle: 'طلبہ کی حفاظت، عملی تجربات اور معیاری تدریس کے لیے جدید سہولیات کی فراہمی۔',
+            resultsKicker: 'بورڈ امتحانات میں نمایاں کارکردگی',
+            resultsTitle: 'شاندار بورڈ نتائج اور پوزیشن ہولڈرز',
+            statYears: 'سالہ تعلیمی خدمات',
+            statStudents: 'زیرِ تعلیم طلبہ',
+            statFaculty: 'ماہر اساتذہ کرام',
+            statPass: 'بورڈ پاس تناسب',
+            formKicker: 'داخلہ سیشن 2026–2027',
+            formTitle: 'آن لائن داخلہ فارم اور فوری واٹس ایپ ارسال',
+            formSubtitle: 'نیچے دیا گیا فارم پُر کریں اور ایک کلک میں اپنی درخواست اسکول کے واٹس ایپ ایڈمیشن آفس بھیجیں۔',
+            lblStudentName: 'طالب علم کا مکمل نام *',
+            lblGuardianName: 'والد / سرپرست کا نام *',
+            lblPhone: 'فون / واٹس ایپ نمبر *',
+            lblClass: 'مطلوبہ کلاس / درجہ *',
+            lblPrevSchool: 'سابقہ اسکول (اختیاری)',
+            lblTransport: 'اسکول ٹرانسپورٹ درکار ہے؟',
+            btnSubmitAdmission: 'داخلہ انکوائری جمع کروائیں',
+            reviewsKicker: 'بوریوالہ کے والدین کا اعتماد',
+            reviewsTitle: 'والدین اور طلبہ کے تاثرات',
+            mapKicker: 'بوریوالہ، ضلع وہاڑی، پنجاب',
+            mapTitle: 'ہمارا کیمپس وزٹ کریں',
+            hoursHeading: 'اسکول کھلنے اور بند ہونے کے اوقات',
+            btnDirections: 'گوگل میپس پر راستہ دیکھیں',
+          },
+        };
+
+        window.setLanguage = function (lang) {
+          var dict = translations[lang] || translations.en;
+          document.documentElement.setAttribute('data-lang', lang);
+          document.querySelectorAll('[data-i18n]').forEach(function (el) {
+            var key = el.getAttribute('data-i18n');
+            if (dict[key]) {
+              el.textContent = dict[key];
+            }
+          });
+
+          var btnEn = document.getElementById('lang-btn-en');
+          var btnUr = document.getElementById('lang-btn-ur');
+          var activeClasses = ['bg-white', 'dark:bg-navy-900', 'text-slate-900', 'dark:text-white', 'shadow-sm'];
+          var inactiveClasses = ['text-slate-600', 'dark:text-slate-300'];
+
+          if (lang === 'ur') {
+            btnUr.classList.add.apply(btnUr.classList, activeClasses);
+            btnUr.classList.remove.apply(btnUr.classList, inactiveClasses);
+            btnEn.classList.remove.apply(btnEn.classList, activeClasses);
+            btnEn.classList.add.apply(btnEn.classList, inactiveClasses);
+          } else {
+            btnEn.classList.add.apply(btnEn.classList, activeClasses);
+            btnEn.classList.remove.apply(btnEn.classList, inactiveClasses);
+            btnUr.classList.remove.apply(btnUr.classList, activeClasses);
+            btnUr.classList.add.apply(btnUr.classList, inactiveClasses);
+          }
+        };
+
+        window.toggleTheme = function () {
+          var isDark = document.documentElement.classList.toggle('dark');
+          try {
+            localStorage.setItem('savvy_burewala_theme', isDark ? 'dark' : 'light');
+          } catch (e) {}
+        };
+
+        window.toggleMobileMenu = function (open) {
+          var drawer = document.getElementById('mobile-drawer');
+          var btn = document.getElementById('mobile-menu-open');
+          if (!drawer) return;
+          if (open) {
+            drawer.classList.remove('hidden');
+            drawer.setAttribute('aria-hidden', 'false');
+            if (btn) btn.setAttribute('aria-expanded', 'true');
+          } else {
+            drawer.classList.add('hidden');
+            drawer.setAttribute('aria-hidden', 'true');
+            if (btn) btn.setAttribute('aria-expanded', 'false');
+          }
+        };
+
+        window.selectProgramForAdmission = function (programValue) {
+          var gradeSelect = document.getElementById('gradeLevel');
+          var formSection = document.getElementById('admission-form');
+          var studentInput = document.getElementById('studentName');
+          if (gradeSelect) {
+            gradeSelect.value = programValue;
+          }
+          if (formSection) {
+            formSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          }
+          setTimeout(function () {
+            if (studentInput) studentInput.focus({ preventScroll: true });
+          }, 450);
+        };
+
+        // Animated counters when visible
+        var prefersReducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        var statsObserved = false;
+        var statsGrid = document.getElementById('stats-grid');
+
+        function animateStats() {
+          if (statsObserved || prefersReducedMotion) return;
+          statsObserved = true;
+          document.querySelectorAll('.stat-counter').forEach(function (el) {
+            var target = parseInt(el.getAttribute('data-target') || '0', 10);
+            var suffix = el.getAttribute('data-suffix') || '';
+            var duration = 900;
+            var start = performance.now();
+            function tick(now) {
+              var progress = Math.min((now - start) / duration, 1);
+              var eased = 1 - Math.pow(1 - progress, 3);
+              el.textContent = Math.round(eased * target) + suffix;
+              if (progress < 1) {
+                requestAnimationFrame(tick);
+              } else {
+                el.textContent = target + suffix;
+              }
+            }
+            requestAnimationFrame(tick);
+          });
+        }
+
+        if (statsGrid && 'IntersectionObserver' in window) {
+          var observer = new IntersectionObserver(
+            function (entries) {
+              entries.forEach(function (entry) {
+                if (entry.isIntersecting) {
+                  animateStats();
+                  observer.disconnect();
+                }
+              });
+            },
+            { threshold: 0.25 }
+          );
+          observer.observe(statsGrid);
+        }
+
+        // Admission Form Validation & Instant WhatsApp Dispatch Modal
+        var inquiryForm = document.getElementById('inquiry-form');
+        var formError = document.getElementById('form-error');
+        var formErrorText = document.getElementById('form-error-text');
+
+        if (inquiryForm) {
+          inquiryForm.addEventListener('submit', function (e) {
+            e.preventDefault();
+            var student = document.getElementById('studentName').value.trim();
+            var guardian = document.getElementById('guardianName').value.trim();
+            var phone = document.getElementById('phoneNumber').value.trim();
+            var grade = document.getElementById('gradeLevel').value.trim();
+            var prevSchool = document.getElementById('previousSchool').value.trim() || 'Not specified';
+            var transport = document.getElementById('transportRequired').value;
+
+            // Validate required fields and Pakistani mobile digits (10-13 digits)
+            var digits = phone.replace(/\D/g, '');
+            if (!student || !guardian || !grade) {
+              formErrorText.textContent = 'Please enter Student Name, Father/Guardian Name, and select a Class/Grade.';
+              formError.classList.remove('hidden');
+              return;
+            }
+            if (digits.length < 10 || digits.length > 13) {
+              formErrorText.textContent = 'Please enter a valid Pakistani mobile/WhatsApp number (e.g., 0300-2725111).';
+              formError.classList.remove('hidden');
+              return;
+            }
+
+            formError.classList.add('hidden');
+            var refId = 'TSS-BRW-' + Math.floor(1000 + Math.random() * 9000);
+
+            var summaryEl = document.getElementById('confirm-summary');
+            summaryEl.innerHTML = '';
+            var rows = [
+              ['Reference ID', refId],
+              ['Student Name', student],
+              ['Father / Guardian', guardian],
+              ['Contact / WhatsApp', phone],
+              ['Applying for Class', grade],
+              ['Previous School', prevSchool],
+              ['Transport Required', transport],
+            ];
+            rows.forEach(function (pair) {
+              var row = document.createElement('div');
+              row.className = 'flex items-center justify-between gap-4';
+              var label = document.createElement('span');
+              label.className = 'text-slate-500 dark:text-slate-400';
+              label.textContent = pair[0];
+              var val = document.createElement('span');
+              val.className = 'font-semibold text-slate-900 dark:text-white text-right';
+              val.textContent = pair[1];
+              row.appendChild(label);
+              row.appendChild(val);
+              summaryEl.appendChild(row);
+            });
+
+            var waMessage =
+              'Assalam-o-Alaikum, Admission Inquiry — The Savvy School Burewala Campus (Canal Road)\n' +
+              'Ref ID: ' + refId + '\n' +
+              'Student Name: ' + student + '\n' +
+              'Father/Guardian: ' + guardian + '\n' +
+              'Phone/WhatsApp: ' + phone + '\n' +
+              'Applying for Class: ' + grade + '\n' +
+              'Previous School: ' + prevSchool + '\n' +
+              'Transport Required: ' + transport;
+
+            var waUrl = 'https://wa.me/923002725111?text=' + encodeURIComponent(waMessage);
+            var waBtn = document.getElementById('whatsapp-dispatch-link');
+            if (waBtn) waBtn.setAttribute('href', waUrl);
+
+            var modal = document.getElementById('confirmation-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+          });
+        }
+
+        window.closeConfirmationModal = function () {
+          var modal = document.getElementById('confirmation-modal');
+          if (!modal) return;
+          modal.classList.add('hidden');
+          modal.classList.remove('flex');
+        };
+
+        window.openPolicyModal = function (type) {
+          var modal = document.getElementById('policy-modal');
+          var title = document.getElementById('policy-modal-title');
+          var body = document.getElementById('policy-modal-body');
+          if (!modal || !title || !body) return;
+
+          if (type === 'admission') {
+            title.textContent = 'Admission & Merit Scholarship Policy';
+            body.innerHTML =
+              '<p><strong>1. Age & Placement Assessment:</strong> Admissions for Playgroup through Grade 9 are granted based on age appropriateness and a diagnostic placement test in English, Mathematics, and Urdu/Science.</p>' +
+              '<p><strong>2. Required Documents:</strong> Copy of Student Form-B / Birth Certificate, Guardian CNIC copy, 2 passport-size photographs, and School Leaving Certificate (for Grade 2 and above).</p>' +
+              '<p><strong>3. Merit & Sibling Concessions:</strong> Merit scholarships up to 100% tuition waiver are offered to top board performers and scholarship test qualifiers. Sibling concessions are available upon parent request at the Canal Road campus office.</p>';
+          } else {
+            title.textContent = 'Student & Parent Privacy Policy';
+            body.innerHTML =
+              '<p><strong>1. Data Protection:</strong> Student and guardian contact details submitted through our Online Admission Inquiry Form are used strictly for admission counseling, assessment scheduling, and campus communication.</p>' +
+              '<p><strong>2. No Third-Party Sharing:</strong> The Savvy School Burewala Campus does not sell, rent, or disclose parent phone numbers or student academic records to third-party marketers.</p>' +
+              '<p><strong>3. Campus Security:</strong> CCTV monitoring inside the Canal Road campus is restricted to administrative safety oversight.</p>';
+          }
+          modal.classList.remove('hidden');
+          modal.classList.add('flex');
+        };
+
+        window.closePolicyModal = function () {
+          var modal = document.getElementById('policy-modal');
+          if (!modal) return;
+          modal.classList.add('hidden');
+          modal.classList.remove('flex');
+        };
+
+        // Close modals/drawer with Escape key
+        document.addEventListener('keydown', function (ev) {
+          if (ev.key === 'Escape') {
+            window.closeConfirmationModal();
+            window.closePolicyModal();
+            window.toggleMobileMenu(false);
+          }
+        });
+      })();
+    </script>
+  </body>
+</html>
